@@ -1,0 +1,2 @@
+Main-Class: TypeWord
+Class-Path: jnativehook-2.2.2.jar
